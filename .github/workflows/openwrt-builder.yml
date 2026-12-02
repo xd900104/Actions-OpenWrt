@@ -27,6 +27,10 @@ env:
   UPLOAD_FIRMWARE: true
   UPLOAD_RELEASE: true
   TZ: Asia/Shanghai
+  TARGET: ipq40xx
+  SUBTARGET: generic
+  PROFILE: asus_rt-acrh17
+
 
 jobs:
   build:
